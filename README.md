@@ -23,7 +23,7 @@ For my master's thesis, I built an offline-first MLOps pipeline for **11 activit
 
 **Problem:** How can people search technical documents in English or German while retaining control over document processing?
 
-I developed a multilingual RAG prototype working with **6,126 tender documents**, using Jina embeddings, Qdrant, and Ollama. The focus is retrieving relevant passages, supporting answers with sources, and avoiding reliance on external language-model APIs in the current setup. It also taught me how difficult cross-language retrieval and exact document lookups can be.
+I developed a multilingual RAG prototype using Jina embeddings, Qdrant, and Ollama. In the documented November 2026 retrieval run, the dataset contained **105 tenders, 1,692 PDFs, and 32,370 chunks**; answer generation and the interfaces had not yet been re-tested after the refactor. The focus is retrieving relevant passages, supporting answers with sources, and avoiding reliance on external language-model APIs in the current setup. It also taught me how difficult cross-language retrieval and exact document lookups can be.
 
 [Source code](https://github.com/ShalinVachheta017/multilingual-tender-rag) | [Architecture and design choices](https://shalinvachheta017.github.io/ShalinV_Portfolio/cases/rag.html)
 
