@@ -18,7 +18,7 @@ I build AI systems and run them like real software: tested, deployed and monitor
 
 ### [PageProof: ask documents, get the page as proof](https://github.com/ShalinVachheta017/pageproof-rag)
 
-<a href="https://github.com/ShalinVachheta017/pageproof-rag"><img src="https://raw.githubusercontent.com/ShalinVachheta017/pageproof-rag/main/docs/video/pageproof_30s.gif" alt="30-second video of PageProof"></a>
+<a href="https://github.com/ShalinVachheta017/pageproof-rag"><img src="assets/pageproof.gif" alt="30-second video of PageProof"></a>
 
 | AI | MLOps |
 |---|---|
@@ -26,7 +26,7 @@ I build AI systems and run them like real software: tested, deployed and monitor
 
 ### [Vehicle insurance: which customers to call first](https://github.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline)
 
-<a href="https://github.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline"><img src="https://raw.githubusercontent.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline/main/docs/video/overview-30s.gif" alt="30-second video of the vehicle insurance project"></a>
+<a href="https://github.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline"><img src="assets/insurance.gif" alt="30-second video of the vehicle insurance project"></a>
 
 | AI | MLOps |
 |---|---|
@@ -45,4 +45,4 @@ I build AI systems and run them like real software: tested, deployed and monitor
 ## Tools
 
 **AI:** Python, PyTorch, TensorFlow, scikit-learn, Transformers, LangChain, Qdrant, Ollama<br>
-**MLOps:** Docker, GitHub Actions, MLflow, DVC, FastAPI, AWS, Kubernetes
+**MLOps:** Docker, GitHub Actions, MLflow, DVC, FastAPI, AWS
