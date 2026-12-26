@@ -44,5 +44,5 @@ I build AI systems and run them like real software: tested, deployed and monitor
 
 ## Tools
 
-**AI:** Python, PyTorch, TensorFlow, scikit-learn, Transformers, LangChain, Qdrant, Ollama<br>
+**AI:** Python, PyTorch, TensorFlow, scikit-learn, Transformers, Qdrant, Ollama<br>
 **MLOps:** Docker, GitHub Actions, MLflow, DVC, FastAPI, AWS
