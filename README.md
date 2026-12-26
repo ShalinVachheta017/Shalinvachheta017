@@ -1,51 +1,48 @@
-# Hi, I'm Shalin
+# Shalin Vachheta
 
-I build AI applications, then test, deploy and monitor them.
+### AI engineering and MLOps
+
+I build AI systems and run them like real software: tested, deployed and monitored.
 
 [Portfolio](https://shalinvachheta017.github.io/ShalinV_Portfolio/) · [LinkedIn](https://www.linkedin.com/in/shalin-vachheta/) · [Email](mailto:shalin2010vachheta@gmail.com)
 
-## What I'm building
+## Main projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [Smartwatch gestures: a model that is checked on every recording](https://github.com/ShalinVachheta017/wearable-har-mlops-pipeline)
 
-**[PageProof](https://github.com/ShalinVachheta017/pageproof-rag)**
+<a href="https://github.com/ShalinVachheta017/wearable-har-mlops-pipeline"><img src="assets/smartwatch-pipeline.jpg" alt="Pipeline: record, check, predict, health check, decide, approve, update"></a>
 
-<a href="https://github.com/ShalinVachheta017/pageproof-rag"><img src="https://raw.githubusercontent.com/ShalinVachheta017/pageproof-rag/main/docs/img/app_answer.png" alt="PageProof shows an answer next to its source page"></a>
+| AI | MLOps |
+|---|---|
+| Neural network (1D-CNN + BiLSTM) for 11 hand gestures, 93.6% accuracy in 5-fold cross-validation | 10-stage pipeline with DVC, MLflow, Docker and CI. Monitors every new recording, and a person approves each model update |
 
-Ask German tender documents a question and get the page that proves the answer. It runs on one laptop, without a cloud API.
+### [PageProof: ask documents, get the page as proof](https://github.com/ShalinVachheta017/pageproof-rag)
 
-`RAG` `Qdrant` `BGE-M3` `Ollama` `FastAPI`
+<a href="https://github.com/ShalinVachheta017/pageproof-rag"><img src="https://raw.githubusercontent.com/ShalinVachheta017/pageproof-rag/main/docs/video/pageproof_30s.gif" alt="30-second video of PageProof"></a>
 
-</td>
-<td width="50%" valign="top">
+| AI | MLOps |
+|---|---|
+| RAG in German and English: hybrid search, reranking and a local language model, without a cloud API | Automatic tests on every change, 48 hand-checked questions, and protection against planted instructions |
 
-**[Vehicle insurance](https://github.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline)**
+### [Vehicle insurance: which customers to call first](https://github.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline)
 
 <a href="https://github.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline"><img src="https://raw.githubusercontent.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline/main/docs/video/overview-30s.gif" alt="30-second video of the vehicle insurance project"></a>
 
-Which customers should a sales team call first? Calling 28 of 100 reaches about 75% of the interested ones.
+| AI | MLOps |
+|---|---|
+| Ranks 381,000 customers. Calling 28 of 100 reaches about 75% of the interested ones | Deployment to AWS with GitHub Actions and Docker. A new model goes live only if it beats the old one |
 
-`scikit-learn` `FastAPI` `Docker` `GitHub Actions` `AWS`
+## Other projects
 
-</td>
-</tr>
-</table>
+| Area | Project |
+|---|---|
+| LLM | [Chat summarizer](https://github.com/ShalinVachheta017/pegasus-dialogue-summarization), a fine-tuned PEGASUS model |
+| AI agents | [Job application kit](https://github.com/ShalinVachheta017/ai-job-application-kit), a workflow with a person in control |
+| Deep learning | [Event prediction](https://github.com/ShalinVachheta017/seq2seq-event-prediction), a BiLSTM that predicts what happens next |
+| Machine learning | [Student score prediction](https://github.com/ShalinVachheta017/Student-Performance-Prediction), several models compared in a web app |
+| DevOps | [Kubernetes](https://github.com/ShalinVachheta017/k8s_pra_proj_mlops-E17), an app that restarts itself after a crash |
 
-**Smartwatch gestures:** a neural network that recognises 11 hand gestures, and a pipeline that keeps checking it on new recordings. The code is coming soon.
+## Tools
 
-`TensorFlow` `MLflow` `DVC` `Docker`
-
-## What these projects taught me
-
-- **Use code where code is enough.** In PageProof, the language model got 2 of 8 deadline questions right. Plain code gets 8 of 8.
-- **A confident model can still be wrong.** In the smartwatch project, I also check how often predictions jump and how far the sensor data has moved.
-- **A new model has to earn its place.** In the insurance project, it only goes live if it beats the old one.
-
-## Smaller projects
-
-- [Chat summarizer](https://github.com/ShalinVachheta017/pegasus-dialogue-summarization): PEGASUS, fine-tuned on chat messages
-- [Event prediction](https://github.com/ShalinVachheta017/seq2seq-event-prediction): what happens next in a sequence, with a BiLSTM
-- [Job application kit](https://github.com/ShalinVachheta017/ai-job-application-kit): an AI-assisted workflow where a person always sends the application
-- [Kubernetes practice](https://github.com/ShalinVachheta017/k8s_pra_proj_mlops-E17): what happens when a copy of an app crashes
+**AI:** Python, PyTorch, TensorFlow, scikit-learn, Transformers, LangChain, Qdrant, Ollama<br>
+**MLOps:** Docker, GitHub Actions, MLflow, DVC, FastAPI, AWS, Kubernetes
