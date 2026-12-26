@@ -1,40 +1,51 @@
-# Shalin Vachheta
+# Hi, I'm Shalin
 
-**Machine Learning | MLOps | Applied AI**  
-M.Sc. Mechatronics, University of Siegen, Germany
+I build AI applications, then test, deploy and monitor them.
 
-I build machine learning models and the software that makes them usable. My work connects deep learning research with reliable evaluation, APIs, monitoring, and deployment. I care about understanding why a system works, where it struggles, and what it would take to improve it.
+[Portfolio](https://shalinvachheta017.github.io/ShalinV_Portfolio/) · [LinkedIn](https://www.linkedin.com/in/shalin-vachheta/) · [Email](mailto:shalin2010vachheta@gmail.com)
 
-**Open to full-time junior roles in Machine Learning Engineering, MLOps, and Applied AI.** Based in Germany and open to relocation.
+## What I'm building
 
-[Portfolio (English)](https://shalinvachheta017.github.io/ShalinV_Portfolio/) | [Portfolio (Deutsch)](https://shalinvachheta017.github.io/ShalinV_Portfolio/de/) | [LinkedIn](https://www.linkedin.com/in/shalin-vachheta/) | [Email](mailto:shalin2010vachheta@gmail.com)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Selected engineering work
+**[PageProof](https://github.com/ShalinVachheta017/pageproof-rag)**
 
-### 1. Wearable activity recognition: beyond a single accuracy score
+<a href="https://github.com/ShalinVachheta017/pageproof-rag"><img src="https://raw.githubusercontent.com/ShalinVachheta017/pageproof-rag/main/docs/img/app_answer.png" alt="PageProof shows an answer next to its source page"></a>
 
-**Problem:** Can a model trained on smartwatch sensor data recognize activities from people it has never seen?
+Ask German tender documents a question and get the page that proves the answer. It runs on one laptop, without a cloud API.
 
-For my master's thesis, I built an offline-first MLOps pipeline for **11 activities**, including data checks, inference, risk monitoring, and human-reviewed model updates. The model reached **93.61% accuracy** in within-distribution cross-validation, but only **44.42% mean accuracy** when evaluated with leave-one-user-out testing. The gap showed why generalization and monitoring matter as much as model training. This is a research prototype, not a clinical system.
+`RAG` `Qdrant` `BGE-M3` `Ollama` `FastAPI`
 
-[Source code](https://github.com/ShalinVachheta017/wearable-har-mlops-pipeline) | [Architecture and evaluation](https://shalinvachheta017.github.io/ShalinV_Portfolio/cases/thesis.html)
+</td>
+<td width="50%" valign="top">
 
-### 2. Privacy-first RAG: finding evidence in long documents
+**[Vehicle insurance](https://github.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline)**
 
-**Problem:** How can people search technical documents in English or German while retaining control over document processing?
+<a href="https://github.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline"><img src="https://raw.githubusercontent.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline/main/docs/video/overview-30s.gif" alt="30-second video of the vehicle insurance project"></a>
 
-I developed a multilingual RAG prototype using Jina embeddings, Qdrant, and Ollama. In the documented November 2026 retrieval run, the dataset contained **105 tenders, 1,692 PDFs, and 32,370 chunks**; answer generation and the interfaces had not yet been re-tested after the refactor. The focus is retrieving relevant passages, supporting answers with sources, and avoiding reliance on external language-model APIs in the current setup. It also taught me how difficult cross-language retrieval and exact document lookups can be.
+Which customers should a sales team call first? Calling 28 of 100 reaches about 75% of the interested ones.
 
-[Source code](https://github.com/ShalinVachheta017/multilingual-tender-rag) | [Architecture and design choices](https://shalinvachheta017.github.io/ShalinV_Portfolio/cases/rag.html)
+`scikit-learn` `FastAPI` `Docker` `GitHub Actions` `AWS`
 
-### 3. Vehicle insurance MLOps: moving beyond the notebook
+</td>
+</tr>
+</table>
 
-**Problem:** How do training, model artifacts, an inference service, and deployment fit together?
+**Smartwatch gestures:** a neural network that recognises 11 hand gestures, and a pipeline that keeps checking it on new recordings. The code is coming soon.
 
-I developed a modular ML pipeline with **FastAPI, Docker, GitHub Actions, and AWS deployment components**. This project helped me connect data processing and modeling with application and infrastructure decisions. Previous model performance figures are withheld until a leakage-free reevaluation is completed.
+`TensorFlow` `MLflow` `DVC` `Docker`
 
-[Source code](https://github.com/ShalinVachheta017/vehicle-insurance-mlops-pipeline) | [Pipeline and cloud workflow](https://shalinvachheta017.github.io/ShalinV_Portfolio/cases/insurance.html)
+## What these projects taught me
 
-**Technical toolkit:** Python, PyTorch, TensorFlow, scikit-learn, FastAPI, Docker, MLflow, DVC, Qdrant, AWS
+- **Use code where code is enough.** In PageProof, the language model got 2 of 8 deadline questions right. Plain code gets 8 of 8.
+- **A confident model can still be wrong.** In the smartwatch project, I also check how often predictions jump and how far the sensor data has moved.
+- **A new model has to earn its place.** In the insurance project, it only goes live if it beats the old one.
 
-For the full project stories, code references, architecture diagrams, and limitations, visit my [portfolio](https://shalinvachheta017.github.io/ShalinV_Portfolio/).
+## Smaller projects
+
+- [Chat summarizer](https://github.com/ShalinVachheta017/pegasus-dialogue-summarization): PEGASUS, fine-tuned on chat messages
+- [Event prediction](https://github.com/ShalinVachheta017/seq2seq-event-prediction): what happens next in a sequence, with a BiLSTM
+- [Job application kit](https://github.com/ShalinVachheta017/ai-job-application-kit): an AI-assisted workflow where a person always sends the application
+- [Kubernetes practice](https://github.com/ShalinVachheta017/k8s_pra_proj_mlops-E17): what happens when a copy of an app crashes
